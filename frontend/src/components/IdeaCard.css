@@ -1,0 +1,269 @@
+.idea-card {
+  background: white;
+  border-radius: 16px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid #F3F4F6;
+}
+
+.idea-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.user-info {
+  display: flex;
+  gap: 0.8rem;
+  align-items: center;
+}
+
+.user-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #E0E7FF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+}
+
+.user-name {
+  font-weight: 700;
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  color: #1F2937;
+  font-size: 1rem;
+}
+
+.card-date {
+  font-size: 0.85rem;
+  color: #6B7280;
+  margin: 0;
+}
+
+.card-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  font-family: 'Poppins', sans-serif;
+  color: #1F2937;
+  margin: 1rem 0 0.5rem;
+  line-height: 1.4;
+}
+
+.card-description {
+  color: #6B7280;
+  line-height: 1.6;
+  margin: 0.5rem 0 1rem;
+  font-size: 0.95rem;
+}
+
+.card-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+
+.tag {
+  background: #3B82F6;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  box-shadow: 0 2px 4px rgba(59, 130, 246, 0.3);
+}
+
+.card-category {
+  color: #6B7280;
+  font-size: 0.9rem;
+  margin: 0.5rem 0;
+}
+
+.card-actions {
+  display: flex;
+  gap: 0.8rem;
+  margin-top: 1rem;
+  flex-wrap: wrap;
+}
+
+.action-btn {
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-size: 20px;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+/* Like Button - Heart color only */
+.like-btn {
+  background: transparent;
+  color: #dfe4eee7;
+  border: 2px solid #E5E7EB;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  filter: grayscale(100%);
+}
+
+.like-btn:hover {
+  background: #F9FAFB;
+  border-color: #D1D5DB;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  filter: grayscale(0%);
+}
+
+.like-btn.liked {
+  background: transparent;
+  color: #EF4444;
+  border-color: #E5E7EB;
+  filter: grayscale(0%);
+}
+
+.like-btn.liked:hover {
+  background: #FEF2F2;
+  border-color: #FCA5A5;
+}
+
+/* Comment Button - Gray */
+.comment-btn {
+  background: white;
+  color: white;
+  box-shadow: 0 2px 4px rgba(178, 194, 224, 0.3);
+}
+
+.comment-btn:hover {
+  background: white;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(107, 114, 128, 0.4);
+}
+
+/* Edit Button - Yellow */
+.edit-btn {
+  background: #FBBF24;
+  color: #78350F;
+  box-shadow: 0 2px 4px rgba(251, 191, 36, 0.3);
+}
+
+.edit-btn:hover {
+  background: #F59E0B;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(251, 191, 36, 0.4);
+}
+
+/* Delete Button - Red */
+.delete-btn {
+  background: #EF4444;
+  color: white;
+  box-shadow: 0 2px 4px rgba(239, 68, 68, 0.3);
+}
+
+.delete-btn:hover {
+  background: #DC2626;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(239, 68, 68, 0.4);
+}
+
+.comments-section {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #E5E7EB;
+}
+
+.comments-list {
+  max-height: 300px;
+  overflow-y: auto;
+  margin-bottom: 1rem;
+}
+
+.comment {
+  background: #F9FAFB;
+  padding: 0.8rem;
+  border-radius: 8px;
+  margin-bottom: 0.8rem;
+}
+
+.comment strong {
+  color: #1F2937;
+  margin-right: 0.5rem;
+}
+
+.comment-date {
+  font-size: 0.75rem;
+  color: #9CA3AF;
+  margin-left: 0.5rem;
+}
+
+.no-comments {
+  text-align: center;
+  color: #9CA3AF;
+  padding: 1rem;
+}
+
+.comment-form {
+  display: flex;
+  gap: 0.8rem;
+}
+
+.comment-input {
+  flex: 1;
+  padding: 0.8rem;
+  border: 2px solid #E5E7EB;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  transition: border-color 0.3s;
+}
+
+.comment-input:focus {
+  outline: none;
+  border-color: #3B82F6;
+}
+
+.comment-submit {
+  padding: 0.8rem 1.5rem;
+  background: #3B82F6;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.comment-submit:hover {
+  background: #2563EB;
+}
+
+@media (max-width: 768px) {
+  .idea-card {
+    padding: 1rem;
+  }
+  
+  .card-title {
+    font-size: 1.2rem;
+  }
+  
+  .card-actions {
+    gap: 0.5rem;
+  }
+  
+  .action-btn {
+    padding: 0.5rem 0.8rem;
+    font-size: 0.85rem;
+  }
+}
